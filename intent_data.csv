@@ -1,0 +1,13 @@
+text,intent
+what is the weather today,weather
+will it rain tomorrow,weather
+play some music,music
+start the song,music
+stop the music,music
+book a train ticket,booking
+i want to book a flight,booking
+book a cab,book
+call a taxi,book
+turn on the lights,device
+turn off the fan,device
+increase the volume,device
